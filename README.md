@@ -4,7 +4,7 @@
 
 <div align="center">
 <span>  </span>
-<img height="170px" src="https://github-readme-stats.shion.dev/api?username=siyiovo&show_icons=true&theme=tokyonight&cache_seconds=600" /><span>  </span><img height="170px" src="https://github-readme-stats.shion.dev/api/top-langs/?username=siyiovo&theme=tokyonight&cache_seconds=600" />
+<img height="170px" src="https://github-readme-stats.vercel.app/api?username=siyiovo&show_icons=true&theme=tokyonight" /><span>  </span><img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siyiovo&theme=tokyonight" />
 <span>  </span>
 </div>
 
